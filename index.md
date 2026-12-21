@@ -28,10 +28,8 @@ permalink: /
 ## 🎓 Education
 - **Ph.D. in Animal Science**  
   <a href="https://sungwookim.wordpress.ncsu.edu/kimlab/" style="color:#CC0000">North Carolina State University</a>, Raleigh, NC, Jan 2025–Present  
-
 - **M.S. in Animal Science**  
   <a href="http://pig.konkuk.ac.kr/" style="color:#00693E">Konkuk University</a>, Seoul, South Korea, Aug 2023  
-
 - **B.S. in Animal Science and Technology**  
   Konkuk University, Seoul, South Korea, Aug 2021
 
@@ -39,11 +37,11 @@ permalink: /
   
 
 ## 🏆 Awards & Scholarships
-- **2026** — 2026 CFIA Scholarship, Carolina Feed Industry Association
-- **2026** — Julius D. Gwaltney Endowment Travel Award, North Carolina State University
-- **2026** — Pinnacle Award, International Ingredient Corporation
-- **2026** — James A. Graham Scholarship, North Carolina State University
-- **2025** — University Graduate Fellowship, North Carolina State University
+- **2026** — 2026 CFIA Scholarship - Carolina Feed Industry Association
+- **2026** — Julius D. Gwaltney Endowment Travel Award - North Carolina State University
+- **2026** — Pinnacle Award - International Ingredient Corporation
+- **2026** — James A. Graham Scholarship - North Carolina State University
+- **2025** — University Graduate Fellowship - North Carolina State University
 
 
 ---
