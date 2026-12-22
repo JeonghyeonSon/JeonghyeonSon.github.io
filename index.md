@@ -40,8 +40,9 @@ permalink: /
 - **2026** — 2026 CFIA Scholarship - Carolina Feed Industry Association
 - **2026** — Julius D. Gwaltney Endowment Travel Award - North Carolina State University
 - **2026** — Pinnacle Award - International Ingredient Corporation
-- **2026** — James A. Graham Scholarship - North Carolina State University
+- **2026-2027** — James A. Graham Scholarship - North Carolina State University
 - **2025** — University Graduate Fellowship - North Carolina State University
+- **2021-2022** — KU Excellent Research Scholarship (Type A) - Konkuk University
 
 
 ---
